@@ -9,7 +9,7 @@
   {{-- Header Halaman --}}
   <div class="text-center mb-8">
     <a href="{{ route('admin.partners.index') }}" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white border border-emerald-950/10 text-xs font-bold text-naturae-darkgreen hover:bg-naturae-cream shadow-xs mb-4 transition-colors">
-      <span>← Kembali ke Partner &amp; Collab</span>
+      <span>← Kembali</span>
     </a>
 
     <h1 class="font-header text-4xl sm:text-5xl text-naturae-darkgreen uppercase tracking-tight leading-none mb-2">
@@ -124,8 +124,7 @@
           type="submit"
           class="px-7 py-3 rounded-full bg-naturae-darkgreen hover:bg-naturae-darkgreen-light active:scale-95 text-white font-extrabold text-sm tracking-wide shadow-lg hover:shadow-xl transition-all flex items-center gap-2"
         >
-          <span>Simpan Perubahan</span>
-          <span>✓</span>
+          Simpan
         </button>
       </div>
 

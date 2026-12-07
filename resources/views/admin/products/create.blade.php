@@ -9,18 +9,14 @@
   {{-- Header Halaman --}}
   <div class="text-center mb-8">
     <a href="{{ route('admin.products.index') }}" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white border border-emerald-950/10 text-xs font-bold text-naturae-darkgreen hover:bg-naturae-cream shadow-xs mb-4 transition-colors">
-      <span>← Kembali ke Daftar Produk</span>
+      <span>← Kembali</span>
     </a>
 
     <h1 class="font-header text-4xl sm:text-5xl text-naturae-darkgreen uppercase tracking-tight leading-none mb-2">
       Tambah Produk
     </h1>
-    <p class="text-sm sm:text-base text-emerald-950/75 max-w-lg mx-auto">
-      Isi formulir di bawah ini untuk menambahkan varian cold-pressed juice baru ke katalog website Naturae.
-    </p>
   </div>
 
-  {{-- Form Tambah Produk (Gaya Kartu Landing Page) --}}
   <div class="bg-white rounded-3xl border border-emerald-950/5 shadow-card p-6 sm:p-10">
     <form action="{{ route('admin.products.store') }}" method="POST" enctype="multipart/form-data" class="space-y-6">
       @csrf
@@ -39,9 +35,6 @@
           required
           class="w-full px-4 py-3 rounded-2xl border border-emerald-950/15 bg-[#FAF6EE]/40 focus:bg-white focus:border-naturae-darkgreen focus:outline-none focus:ring-2 focus:ring-naturae-green text-sm transition-all @error('name') border-naturae-red @enderror"
         >
-        <p class="text-[11px] text-emerald-950/60 mt-1.5">
-          Slug URL akan otomatis dibuat dari nama produk (contoh: <code>berry-watermelon</code>).
-        </p>
         @error('name')
           <p class="text-xs text-naturae-red mt-1 font-bold">{{ $message }}</p>
         @enderror
@@ -157,8 +150,7 @@
           type="submit"
           class="px-7 py-3 rounded-full bg-naturae-darkgreen hover:bg-naturae-darkgreen-light active:scale-95 text-white font-extrabold text-sm tracking-wide shadow-lg hover:shadow-xl transition-all flex items-center gap-2"
         >
-          <span>Simpan Produk</span>
-          <span>→</span>
+          Simpan
         </button>
       </div>
 

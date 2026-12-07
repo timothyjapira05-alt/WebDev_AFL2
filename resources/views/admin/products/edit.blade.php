@@ -10,10 +10,10 @@
   <div class="text-center mb-8">
     <div class="flex items-center justify-center gap-3 mb-4">
       <a href="{{ route('admin.products.index') }}" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white border border-emerald-950/10 text-xs font-bold text-naturae-darkgreen hover:bg-naturae-cream shadow-xs transition-colors">
-        <span>← Kembali ke Daftar Produk</span>
+        <span>← Kembali</span>
       </a>
       <a href="{{ route('products.show', $product) }}" target="_blank" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-naturae-cream border border-emerald-950/10 text-xs font-bold text-naturae-darkgreen hover:bg-white shadow-xs transition-colors">
-        <span>Lihat di Website ↗</span>
+        <span>Lihat di Website</span>
       </a>
     </div>
 
@@ -23,12 +23,8 @@
     <p class="font-subheader text-xl text-naturae-red mb-1">
       {{ $product->name }}
     </p>
-    <p class="text-xs sm:text-sm text-emerald-950/75 max-w-lg mx-auto">
-      Ubah informasi atau ganti foto produk. Slug akan otomatis diperbarui jika nama produk diubah.
-    </p>
   </div>
 
-  {{-- Form Edit Produk (Gaya Kartu Landing Page) --}}
   <div class="bg-white rounded-3xl border border-emerald-950/5 shadow-card p-6 sm:p-10">
     <form action="{{ route('admin.products.update', $product) }}" method="POST" enctype="multipart/form-data" class="space-y-6">
       @csrf
@@ -47,9 +43,6 @@
           required
           class="w-full px-4 py-3 rounded-2xl border border-emerald-950/15 bg-[#FAF6EE]/40 focus:bg-white focus:border-naturae-darkgreen focus:outline-none focus:ring-2 focus:ring-naturae-green text-sm transition-all @error('name') border-naturae-red @enderror"
         >
-        <p class="text-[11px] text-emerald-950/60 mt-1.5">
-          Slug saat ini: <code>{{ $product->slug }}</code> (URL: <code>/products/{{ $product->slug }}</code>).
-        </p>
         @error('name')
           <p class="text-xs text-naturae-red mt-1 font-bold">{{ $message }}</p>
         @enderror
@@ -167,8 +160,7 @@
           type="submit"
           class="px-7 py-3 rounded-full bg-naturae-darkgreen hover:bg-naturae-darkgreen-light active:scale-95 text-white font-extrabold text-sm tracking-wide shadow-lg hover:shadow-xl transition-all flex items-center gap-2"
         >
-          <span>Simpan Perubahan</span>
-          <span>✓</span>
+          Simpan
         </button>
       </div>
 

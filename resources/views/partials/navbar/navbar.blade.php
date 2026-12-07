@@ -39,7 +39,6 @@
         @auth
           @if(Auth::user()->isAdmin())
             <a href="{{ route('admin.products.index') }}" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-950/5 hover:bg-emerald-950/10 text-naturae-darkgreen font-bold text-xs border border-emerald-950/10 transition-colors shadow-xs" title="Panel Manajemen Admin">
-              <span>⚙️</span>
               <span>Admin</span>
             </a>
           @else
