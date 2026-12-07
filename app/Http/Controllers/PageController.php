@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\PartnerLogo;
 
 class PageController extends Controller
 {
@@ -19,8 +20,11 @@ class PageController extends Controller
     }
 
     public function touch(){
+        $partnerLogos = PartnerLogo::orderBy('id', 'asc')->get();
+
         return view('GetInTouch', [
-            'title' => 'Get In Touch'
+            'title' => 'Get In Touch',
+            'partnerLogos' => $partnerLogos,
         ]);
     }
 

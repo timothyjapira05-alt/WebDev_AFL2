@@ -47,6 +47,66 @@
     </div>
   </div>
 
+  <!-- PARTNER & KOLABORASI KAMI (Dikelola Khusus Admin) -->
+  <div id="partner-collab" class="pt-16 md:pt-20 pb-4 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-950/5 border border-emerald-900/10 text-naturae-darkgreen text-xs font-bold uppercase tracking-wider mb-3">
+      🤝 Official Collaborations
+    </span>
+
+    <h2 class="font-header text-3xl sm:text-4xl md:text-5xl text-naturae-darkgreen uppercase tracking-tight mb-3">
+      Partner &amp; Kolaborasi
+    </h2>
+
+    <p class="text-emerald-950/75 text-sm sm:text-base leading-relaxed mb-10 max-w-xl mx-auto">
+      Perusahaan dan brand yang telah mempercayai serta berkolaborasi bersama Naturae Cold Press Juice.
+    </p>
+
+    @if(isset($partnerLogos) && $partnerLogos->isNotEmpty())
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-5 sm:gap-6">
+        @foreach($partnerLogos as $partner)
+          @if($partner->website_url)
+            <a href="{{ $partner->website_url }}" target="_blank" rel="noopener noreferrer"
+               class="group p-5 rounded-3xl bg-white border border-emerald-950/5 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col items-center justify-center text-center">
+          @else
+            <div class="group p-5 rounded-3xl bg-white border border-emerald-950/5 shadow-card transition-all duration-300 flex flex-col items-center justify-center text-center">
+          @endif
+
+            <div class="w-full h-24 rounded-2xl bg-naturae-bg/70 border border-emerald-950/5 p-3 flex items-center justify-center mb-3 overflow-hidden">
+              <img
+                src="{{ asset($partner->logo) }}"
+                alt="Logo {{ $partner->company_name }}"
+                class="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                loading="lazy"
+              >
+            </div>
+
+            <h3 class="font-subheader text-base sm:text-lg text-naturae-darkgreen leading-snug mb-1 group-hover:text-naturae-red transition-colors">
+              {{ $partner->company_name }}
+            </h3>
+
+            @if($partner->category)
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-naturae-green-light border border-emerald-900/10 text-[10px] font-bold text-naturae-darkgreen uppercase tracking-wider">
+                {{ $partner->category }}
+              </span>
+            @endif
+
+          @if($partner->website_url)
+            </a>
+          @else
+            </div>
+          @endif
+        @endforeach
+      </div>
+    @else
+      <div class="p-8 rounded-3xl bg-white/80 border border-emerald-950/5 shadow-soft max-w-xl mx-auto">
+        <p class="font-subheader text-lg text-naturae-darkgreen mb-1">Nantikan Partner Kolaborasi Kami!</p>
+        <p class="text-xs sm:text-sm text-emerald-950/70">
+          Saat ini belum ada logo partner yang ditampilkan. Tertarik berkolaborasi dengan Naturae? Ajukan lewat formulir di bawah ini.
+        </p>
+      </div>
+    @endif
+  </div>
+
   <!-- BECOME A PARTNER -->
 <div id="become-a-partner" class="pt-10 md:pt-12 pb-16 md:pb-24 text-center">
   <h1 class="font-header text-4xl sm:text-5xl text-naturae-darkgreen uppercase tracking-tight mb-4 mt-20">
@@ -82,19 +142,19 @@
             <div>
               <label for="name" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1">Nama</label>
               <input id="name" type="text" name="name" value="{{ old('name') }}" required maxlength="100"
-                     class="w-full rounded-xl border border-emerald-950/15 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-naturae-green">
+                    class="w-full rounded-xl border border-emerald-950/15 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-naturae-green">
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label for="email" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1">Email</label>
                 <input id="email" type="email" name="email" value="{{ old('email') }}" required maxlength="150"
-                       class="w-full rounded-xl border border-emerald-950/15 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-naturae-green">
+                      class="w-full rounded-xl border border-emerald-950/15 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-naturae-green">
               </div>
               <div>
                 <label for="phone" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1">No. WhatsApp</label>
                 <input id="phone" type="text" name="phone" value="{{ old('phone') }}" maxlength="20"
-                       class="w-full rounded-xl border border-emerald-950/15 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-naturae-green">
+                      class="w-full rounded-xl border border-emerald-950/15 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-naturae-green">
               </div>
             </div>
 
@@ -102,12 +162,12 @@
               <div>
                 <label for="business_name" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1">Nama Usaha</label>
                 <input id="business_name" type="text" name="business_name" value="{{ old('business_name') }}" required maxlength="150"
-                       class="w-full rounded-xl border border-emerald-950/15 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-naturae-green">
+                      class="w-full rounded-xl border border-emerald-950/15 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-naturae-green">
               </div>
               <div>
                 <label for="city" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1">Kota / Area</label>
                 <input id="city" type="text" name="city" value="{{ old('city') }}" required maxlength="100"
-                       class="w-full rounded-xl border border-emerald-950/15 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-naturae-green">
+                      class="w-full rounded-xl border border-emerald-950/15 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-naturae-green">
               </div>
             </div>
 

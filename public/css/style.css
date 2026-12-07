@@ -1,13 +1,13 @@
 /* ==========================================================================
-   NATURAE COLD PRESS JUICE — OFFICIAL STYLESHEET
-   Location: public/css/style.css
+    NATURAE COLD PRESS JUICE — OFFICIAL STYLESHEET
+    Location: public/css/style.css
    ========================================================================== */
 
 /* 0. CUSTOM LOCAL FONT FACES */
 @font-face {
   font-family: 'Zero Cool';
   src: url('../fonts/ZeroCool.ttf') format('truetype'),
-       url('/fonts/ZeroCool.ttf') format('truetype');
+  url('/fonts/ZeroCool.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -16,7 +16,7 @@
 @font-face {
   font-family: 'Keep on Truckin';
   src: url('../fonts/KeepOnTruckin.ttf') format('truetype'),
-       url('/fonts/KeepOnTruckin.ttf') format('truetype');
+  url('/fonts/KeepOnTruckin.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -25,7 +25,7 @@
 @font-face {
   font-family: 'Urbanist';
   src: url('../fonts/Urbanist-Bold.ttf') format('truetype'),
-       url('/fonts/Urbanist-Bold.ttf') format('truetype');
+  url('/fonts/Urbanist-Bold.ttf') format('truetype');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;

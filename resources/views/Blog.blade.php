@@ -5,14 +5,13 @@
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     
     <div class="text-center max-w-3xl mx-auto mb-14">
-
-      <h1 class="font-header text-4xl sm:text-5xl text-naturae-darkgreen uppercase tracking-tight mb-4">
+        <h1 class="font-header text-4xl sm:text-5xl text-naturae-darkgreen uppercase tracking-tight mb-4">
         Inspirasi & Edukasi Nutrisi
-      </h1>
+        </h1>
 
-      <p class="text-emerald-950/75 text-sm sm:text-base leading-relaxed">
+        <p class="text-emerald-950/75 text-sm sm:text-base leading-relaxed">
         Artikel ringan seputar cold press juice, hidrasi alami, dan tips menjaga kesehatan di tengah rutinitas harian.
-      </p>
+        </p>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">

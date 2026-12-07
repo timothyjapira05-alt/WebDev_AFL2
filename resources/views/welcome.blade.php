@@ -62,25 +62,25 @@
               </div>
 
               <img src="{{ asset('assets/tropical-splash-home.webp') }}"
-                   alt="Naturae Tropical Splash - Watermelon, Pineapple, Lemon"
-                   draggable="false"
-                   class="w-full aspect-[4/9] object-cover mix-blend-multiply select-none">
+                alt="Naturae Tropical Splash - Watermelon, Pineapple, Lemon"
+                draggable="false"
+                class="w-full aspect-[4/9] object-cover mix-blend-multiply select-none">
             </div>
 
             <!-- Produk 2: Fresh Immunity -->
             <div class="flex-1 min-w-0 -ml-6 sm:-ml-8 md:-ml-10 transform -translate-y-4 hover:-translate-y-6 hover:scale-105 transition-all duration-300 z-10">
               <img src="{{ asset('assets/fresh-immunity-home.webp') }}"
-                   alt="Naturae Fresh Immunity - Pineapple, Apple, Carrot"
-                   draggable="false"
-                   class="w-full aspect-[4/9] object-cover mix-blend-multiply select-none">
+                  alt="Naturae Fresh Immunity - Pineapple, Apple, Carrot"
+                  draggable="false"
+                  class="w-full aspect-[4/9] object-cover mix-blend-multiply select-none">
             </div>
 
             <!-- Produk 3: Green Vitality -->
             <div class="flex-1 min-w-0 -ml-6 sm:-ml-8 md:-ml-10 transform rotate-3 hover:rotate-0 hover:scale-105 transition-all duration-300">
               <img src="{{ asset('assets/green-vitality-home.webp') }}"
-                   alt="Naturae Green Vitality - Pineapple, Apple, Pakcoy"
-                   draggable="false"
-                   class="w-full aspect-[4/9] object-cover mix-blend-multiply select-none">
+                  alt="Naturae Green Vitality - Pineapple, Apple, Pakcoy"
+                  draggable="false"
+                  class="w-full aspect-[4/9] object-cover mix-blend-multiply select-none">
             </div>
 
           </div>

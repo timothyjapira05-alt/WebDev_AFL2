@@ -25,11 +25,18 @@
         <h4 class="font-display text-sm uppercase tracking-wider text-emerald-200 font-bold">Navigasi Halaman</h4>
         <ul class="space-y-2 text-xs sm:text-sm text-emerald-200/70">
           <li><a href="{{ url('/') }}" class="hover:text-white transition-colors">Beranda</a></li>
-          <li><a href="{{ url('products') }}" class="hover:text-white transition-colors">Products</a></li>
+          <li><a href="{{ route('products') }}" class="hover:text-white transition-colors">Products</a></li>
           <li><a href="{{ url('/Blog') }}" class="hover:text-white transition-colors">Blog</a></li>
           <li><a href="{{ url('/Story') }}" class="hover:text-white transition-colors">Our Story</a></li>
           <li><a href="{{ url('/about_us') }}" class="hover:text-white transition-colors">About Us</a></li>
           <li><a href="{{ url('/GetInTouch') }}" class="hover:text-white transition-colors">Get In Touch</a></li>
+          @auth
+            @if(Auth::user()->isAdmin())
+              <li class="pt-1"><a href="{{ route('admin.products.index') }}" class="text-emerald-300 font-bold hover:text-white transition-colors flex items-center gap-1.5"><span>⚙️</span> Admin Panel</a></li>
+            @endif
+          @else
+            <li class="pt-1"><a href="{{ route('login') }}" class="text-emerald-300 font-bold hover:text-white transition-colors">Login Akun</a></li>
+          @endauth
         </ul>
       </div>
 

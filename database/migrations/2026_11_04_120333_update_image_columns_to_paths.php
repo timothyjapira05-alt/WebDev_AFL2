@@ -20,12 +20,12 @@ return new class extends Migration
 
         Schema::table('blog_posts', function (Blueprint $table) {
             $table->string('image')->nullable()->change();
-            $table->dropColumn('image_mime_type');
+            // $table->dropColumn('image_mime_type');
         });
     }
 
     public function down(): void
     {
-        // Tidak mengembalikan format BLOB.
+        //
     }
 };
